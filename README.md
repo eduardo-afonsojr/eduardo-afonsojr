@@ -6,6 +6,10 @@ I build automated tests for web apps, APIs, and mobile apps. I also fix bugs in 
 
 ### Open source contributions
 
+[![Merged PRs in public repositories outside my account](https://img.shields.io/github/issues-search?query=is%3Apr+is%3Amerged+author%3Aeduardo-afonsojr+is%3Apublic+-user%3Aeduardo-afonsojr&label=Merged+PRs&color=2ea44f&style=flat-square)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aeduardo-afonsojr+is%3Apublic+-user%3Aeduardo-afonsojr&type=pullrequests)
+
+The counter tracks my merged pull requests in public repositories outside my GitHub account. Here are a few examples from four testing frameworks.
+
 | Project | What I fixed | Merged PRs |
 | --- | --- | --- |
 | **Appium** | Fixed MJPEG frame parsing in the Android and iOS drivers so screenshots no longer showed stale frames when a network read split or combined frames. | [UiAutomator2 #1111](https://github.com/appium/appium-uiautomator2-driver/pull/1111) · [XCUITest #3181](https://github.com/appium/appium-xcuitest-driver/pull/3181) |
