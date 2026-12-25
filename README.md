@@ -31,7 +31,7 @@ In a demo using Datafaker’s test suite, Maven reported `BUILD SUCCESS` after I
 
 **[Live demo](https://playwright-banking-e2e.vercel.app/) · [Test report](https://eduardo-afonsojr.github.io/playwright-banking-e2e/)**
 
-I built a small banking app to show how I test transfers, account balances, and transaction history. Playwright covers user journeys and simulates network failures. Jest tests business rules in isolation and API handlers against a real MongoDB instance, and Newman verifies API contracts. GitHub Actions splits the end-to-end suite across parallel jobs and publishes the report.
+I built a small banking app and the test suite that keeps its money correct. The tests cover real bugs I fixed along the way: simultaneous transfers that overdrew an account, $100 that vanished when a write failed halfway, and valid amounts that were rejected. Every spec runs in Chromium, Firefox, WebKit and on a phone-sized screen.
 
 ### Tools
 
